@@ -13,7 +13,7 @@ Complex product problems where I can help define the solution and take responsib
 ## Professional experience
 
 - **Liga Digital Economy, Frontend Engineer (Dec 2025 - present).** Enterprise AI platform: visual editors, document search, authentication, and shared UI components. Angular migrations, state management, client-server editing protocols, and Python/FastAPI contributions. Previously worked on a corporate travel platform.
-- **Gazprombank ETP, Frontend Engineer (Apr 2024 - Dec 2025).** Cloud MDM platform with large tables, validation and approval workflows. Modular architecture, Angular performance, UI standards and mentoring.
+- **Digital Solutions Laboratory, Frontend Engineer (Apr 2024 - Dec 2025).** Cloud MDM platform with large tables, validation and approval workflows. Modular architecture, Angular performance, UI standards and mentoring.
 - **Avtomatika-Service, Junior Frontend Engineer (Oct 2022 - Apr 2024).** Industrial monitoring interfaces, interactive diagrams, microfrontends and a shared design system.
 
 ## Selected projects
